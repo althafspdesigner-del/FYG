@@ -1,0 +1,6 @@
+# Placeholder words so the template renders before real footage exists.
+# For a real edit, words.json comes from transcribing the footage.
+Most people post every day and still get no reach.
+The problem is not the algorithm. It is the first two seconds.
+If the opening line does not make a promise, nobody stays for the rest.
+So write the hook last, and write five of them.
