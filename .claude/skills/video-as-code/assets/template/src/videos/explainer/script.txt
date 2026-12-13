@@ -1,0 +1,9 @@
+# Written for the ear: short sentences, one idea each, the key word last.
+# Lines starting with # are ignored.
+What if a hundred dollars could become eight hundred, without you adding a cent?
+That is compound interest.
+Every year you earn interest on your money. Then you earn interest on that interest.
+At seven percent, your money doubles about every ten years.
+One hundred becomes two hundred. Then four hundred. Then eight hundred.
+You never worked harder. You only waited.
+So the real input is not money. It is time.

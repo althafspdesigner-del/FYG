@@ -1,0 +1,32 @@
+{
+  "name": "video-project",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "sheet": "node scripts/contact-sheet.mjs",
+    "still": "remotion still src/index.ts",
+    "render": "node scripts/render.mjs",
+    "sfx": "node scripts/make-sfx.mjs",
+    "probe": "node scripts/probe.mjs",
+    "silences": "node scripts/silences.mjs",
+    "estimate": "node scripts/words-estimate.mjs",
+    "voice": "node scripts/voice.mjs",
+    "transcribe": "node scripts/transcribe.mjs"
+  },
+  "dependencies": {
+        "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "@remotion/layout-utils": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "@remotion/transitions": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "^5.6.0"
+  }
+}

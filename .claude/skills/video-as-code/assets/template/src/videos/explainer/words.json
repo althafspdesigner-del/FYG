@@ -1,0 +1,361 @@
+{
+ "source": "estimate",
+ "wpm": 165,
+ "words": [
+  {
+   "text": "What",
+   "startMs": 250,
+   "endMs": 481
+  },
+  {
+   "text": "if",
+   "startMs": 501,
+   "endMs": 732
+  },
+  {
+   "text": "a",
+   "startMs": 752,
+   "endMs": 982
+  },
+  {
+   "text": "hundred",
+   "startMs": 1002,
+   "endMs": 1464
+  },
+  {
+   "text": "dollars",
+   "startMs": 1504,
+   "endMs": 1965
+  },
+  {
+   "text": "could",
+   "startMs": 2005,
+   "endMs": 2236
+  },
+  {
+   "text": "become",
+   "startMs": 2256,
+   "endMs": 2948
+  },
+  {
+   "text": "eight",
+   "startMs": 3009,
+   "endMs": 3239
+  },
+  {
+   "text": "hundred,",
+   "startMs": 3259,
+   "endMs": 3721
+  },
+  {
+   "text": "without",
+   "startMs": 3911,
+   "endMs": 4372
+  },
+  {
+   "text": "you",
+   "startMs": 4413,
+   "endMs": 4643
+  },
+  {
+   "text": "adding",
+   "startMs": 4663,
+   "endMs": 5125
+  },
+  {
+   "text": "a",
+   "startMs": 5165,
+   "endMs": 5396
+  },
+  {
+   "text": "cent?",
+   "startMs": 5416,
+   "endMs": 5646
+  },
+  {
+   "text": "That",
+   "startMs": 5986,
+   "endMs": 6217
+  },
+  {
+   "text": "is",
+   "startMs": 6237,
+   "endMs": 6468
+  },
+  {
+   "text": "compound",
+   "startMs": 6488,
+   "endMs": 6949
+  },
+  {
+   "text": "interest.",
+   "startMs": 6990,
+   "endMs": 7682
+  },
+  {
+   "text": "Every",
+   "startMs": 8062,
+   "endMs": 8754
+  },
+  {
+   "text": "year",
+   "startMs": 8814,
+   "endMs": 9045
+  },
+  {
+   "text": "you",
+   "startMs": 9065,
+   "endMs": 9296
+  },
+  {
+   "text": "earn",
+   "startMs": 9316,
+   "endMs": 9547
+  },
+  {
+   "text": "interest",
+   "startMs": 9567,
+   "endMs": 10259
+  },
+  {
+   "text": "on",
+   "startMs": 10319,
+   "endMs": 10550
+  },
+  {
+   "text": "your",
+   "startMs": 10570,
+   "endMs": 10801
+  },
+  {
+   "text": "money.",
+   "startMs": 10821,
+   "endMs": 11282
+  },
+  {
+   "text": "Then",
+   "startMs": 11642,
+   "endMs": 11873
+  },
+  {
+   "text": "you",
+   "startMs": 11893,
+   "endMs": 12124
+  },
+  {
+   "text": "earn",
+   "startMs": 12144,
+   "endMs": 12374
+  },
+  {
+   "text": "interest",
+   "startMs": 12394,
+   "endMs": 13087
+  },
+  {
+   "text": "on",
+   "startMs": 13147,
+   "endMs": 13378
+  },
+  {
+   "text": "that",
+   "startMs": 13398,
+   "endMs": 13628
+  },
+  {
+   "text": "interest.",
+   "startMs": 13648,
+   "endMs": 14341
+  },
+  {
+   "text": "At",
+   "startMs": 14721,
+   "endMs": 14951
+  },
+  {
+   "text": "seven",
+   "startMs": 14972,
+   "endMs": 15433
+  },
+  {
+   "text": "percent,",
+   "startMs": 15473,
+   "endMs": 15935
+  },
+  {
+   "text": "your",
+   "startMs": 16125,
+   "endMs": 16355
+  },
+  {
+   "text": "money",
+   "startMs": 16375,
+   "endMs": 16837
+  },
+  {
+   "text": "doubles",
+   "startMs": 16877,
+   "endMs": 17338
+  },
+  {
+   "text": "about",
+   "startMs": 17379,
+   "endMs": 17840
+  },
+  {
+   "text": "every",
+   "startMs": 17880,
+   "endMs": 18572
+  },
+  {
+   "text": "ten",
+   "startMs": 18633,
+   "endMs": 18863
+  },
+  {
+   "text": "years.",
+   "startMs": 18883,
+   "endMs": 19114
+  },
+  {
+   "text": "One",
+   "startMs": 19454,
+   "endMs": 19916
+  },
+  {
+   "text": "hundred",
+   "startMs": 19956,
+   "endMs": 20417
+  },
+  {
+   "text": "becomes",
+   "startMs": 20457,
+   "endMs": 21149
+  },
+  {
+   "text": "two",
+   "startMs": 21210,
+   "endMs": 21440
+  },
+  {
+   "text": "hundred.",
+   "startMs": 21460,
+   "endMs": 21922
+  },
+  {
+   "text": "Then",
+   "startMs": 22282,
+   "endMs": 22513
+  },
+  {
+   "text": "four",
+   "startMs": 22533,
+   "endMs": 22763
+  },
+  {
+   "text": "hundred.",
+   "startMs": 22783,
+   "endMs": 23245
+  },
+  {
+   "text": "Then",
+   "startMs": 23605,
+   "endMs": 23836
+  },
+  {
+   "text": "eight",
+   "startMs": 23856,
+   "endMs": 24087
+  },
+  {
+   "text": "hundred.",
+   "startMs": 24107,
+   "endMs": 24568
+  },
+  {
+   "text": "You",
+   "startMs": 24928,
+   "endMs": 25159
+  },
+  {
+   "text": "never",
+   "startMs": 25179,
+   "endMs": 25640
+  },
+  {
+   "text": "worked",
+   "startMs": 25681,
+   "endMs": 26142
+  },
+  {
+   "text": "harder.",
+   "startMs": 26182,
+   "endMs": 26644
+  },
+  {
+   "text": "You",
+   "startMs": 27004,
+   "endMs": 27234
+  },
+  {
+   "text": "only",
+   "startMs": 27254,
+   "endMs": 27716
+  },
+  {
+   "text": "waited.",
+   "startMs": 27756,
+   "endMs": 28217
+  },
+  {
+   "text": "So",
+   "startMs": 28578,
+   "endMs": 28808
+  },
+  {
+   "text": "the",
+   "startMs": 28828,
+   "endMs": 29059
+  },
+  {
+   "text": "real",
+   "startMs": 29079,
+   "endMs": 29310
+  },
+  {
+   "text": "input",
+   "startMs": 29330,
+   "endMs": 29791
+  },
+  {
+   "text": "is",
+   "startMs": 29832,
+   "endMs": 30062
+  },
+  {
+   "text": "not",
+   "startMs": 30082,
+   "endMs": 30313
+  },
+  {
+   "text": "money.",
+   "startMs": 30333,
+   "endMs": 30795
+  },
+  {
+   "text": "It",
+   "startMs": 31155,
+   "endMs": 31385
+  },
+  {
+   "text": "is",
+   "startMs": 31405,
+   "endMs": 31636
+  },
+  {
+   "text": "time.",
+   "startMs": 31656,
+   "endMs": 32118
+  }
+ ]
+}

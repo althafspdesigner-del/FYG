@@ -1,0 +1,236 @@
+{
+ "source": "estimate",
+ "wpm": 165,
+ "words": [
+  {
+   "text": "Most",
+   "startMs": 250,
+   "endMs": 481
+  },
+  {
+   "text": "people",
+   "startMs": 501,
+   "endMs": 962
+  },
+  {
+   "text": "post",
+   "startMs": 1002,
+   "endMs": 1233
+  },
+  {
+   "text": "every",
+   "startMs": 1253,
+   "endMs": 1945
+  },
+  {
+   "text": "day",
+   "startMs": 2005,
+   "endMs": 2236
+  },
+  {
+   "text": "and",
+   "startMs": 2256,
+   "endMs": 2487
+  },
+  {
+   "text": "still",
+   "startMs": 2507,
+   "endMs": 2738
+  },
+  {
+   "text": "get",
+   "startMs": 2758,
+   "endMs": 2989
+  },
+  {
+   "text": "no",
+   "startMs": 3009,
+   "endMs": 3239
+  },
+  {
+   "text": "reach.",
+   "startMs": 3259,
+   "endMs": 3490
+  },
+  {
+   "text": "The",
+   "startMs": 3830,
+   "endMs": 4061
+  },
+  {
+   "text": "problem",
+   "startMs": 4081,
+   "endMs": 4542
+  },
+  {
+   "text": "is",
+   "startMs": 4583,
+   "endMs": 4813
+  },
+  {
+   "text": "not",
+   "startMs": 4833,
+   "endMs": 5064
+  },
+  {
+   "text": "the",
+   "startMs": 5084,
+   "endMs": 5315
+  },
+  {
+   "text": "algorithm.",
+   "startMs": 5335,
+   "endMs": 6027
+  },
+  {
+   "text": "It",
+   "startMs": 6407,
+   "endMs": 6638
+  },
+  {
+   "text": "is",
+   "startMs": 6658,
+   "endMs": 6889
+  },
+  {
+   "text": "the",
+   "startMs": 6909,
+   "endMs": 7140
+  },
+  {
+   "text": "first",
+   "startMs": 7160,
+   "endMs": 7390
+  },
+  {
+   "text": "two",
+   "startMs": 7410,
+   "endMs": 7641
+  },
+  {
+   "text": "seconds.",
+   "startMs": 7661,
+   "endMs": 8123
+  },
+  {
+   "text": "If",
+   "startMs": 8483,
+   "endMs": 8713
+  },
+  {
+   "text": "the",
+   "startMs": 8734,
+   "endMs": 8964
+  },
+  {
+   "text": "opening",
+   "startMs": 8984,
+   "endMs": 9676
+  },
+  {
+   "text": "line",
+   "startMs": 9737,
+   "endMs": 10198
+  },
+  {
+   "text": "does",
+   "startMs": 10238,
+   "endMs": 10469
+  },
+  {
+   "text": "not",
+   "startMs": 10489,
+   "endMs": 10720
+  },
+  {
+   "text": "make",
+   "startMs": 10740,
+   "endMs": 11201
+  },
+  {
+   "text": "a",
+   "startMs": 11241,
+   "endMs": 11472
+  },
+  {
+   "text": "promise,",
+   "startMs": 11492,
+   "endMs": 12184
+  },
+  {
+   "text": "nobody",
+   "startMs": 12394,
+   "endMs": 13087
+  },
+  {
+   "text": "stays",
+   "startMs": 13147,
+   "endMs": 13378
+  },
+  {
+   "text": "for",
+   "startMs": 13398,
+   "endMs": 13628
+  },
+  {
+   "text": "the",
+   "startMs": 13648,
+   "endMs": 13879
+  },
+  {
+   "text": "rest.",
+   "startMs": 13899,
+   "endMs": 14130
+  },
+  {
+   "text": "So",
+   "startMs": 14470,
+   "endMs": 14701
+  },
+  {
+   "text": "write",
+   "startMs": 14721,
+   "endMs": 15182
+  },
+  {
+   "text": "the",
+   "startMs": 15222,
+   "endMs": 15453
+  },
+  {
+   "text": "hook",
+   "startMs": 15473,
+   "endMs": 15704
+  },
+  {
+   "text": "last,",
+   "startMs": 15724,
+   "endMs": 15955
+  },
+  {
+   "text": "and",
+   "startMs": 16125,
+   "endMs": 16355
+  },
+  {
+   "text": "write",
+   "startMs": 16375,
+   "endMs": 16837
+  },
+  {
+   "text": "five",
+   "startMs": 16877,
+   "endMs": 17338
+  },
+  {
+   "text": "of",
+   "startMs": 17379,
+   "endMs": 17609
+  },
+  {
+   "text": "them.",
+   "startMs": 17629,
+   "endMs": 17860
+  }
+ ]
+}
